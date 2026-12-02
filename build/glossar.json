@@ -177,6 +177,10 @@
     {"id": "kaufpreisfaktor", "term": "Kaufpreisfaktor", "kat": "Geldanlage", "p": "Kaufpreisfaktors?|Mietmultiplikators?|Jahres(?:netto|kalt)?mieten",
       "kurz": "Kaufpreis einer Immobilie geteilt durch die Jahreskaltmiete. Je höher, desto teurer.",
       "text": "Eine Wohnung für 300.000 € mit 12.000 € Jahreskaltmiete hat den Faktor 25. Damit sich eine voll finanzierte Wohnung aus der Miete trägt, rechnet Finanzfluss mit höchstens 13 bis 19. In München lag der Durchschnitt zuletzt bei rund 36, in Städten wie Gera oder Zwickau bei 12 bis 17, dort aber mit mehr Leerstand und älteren Häusern.",
-     "seite": "wohnung-vermieten-lohnt-sich", "wiki": ""}
+     "seite": "wohnung-vermieten-lohnt-sich", "wiki": ""},
+    {"id": "riester", "term": "Riester-Rente", "kat": "Geldanlage", "p": "Riester(?:-Rente|-Vertr(?:ag|äge|ägen)|vertr(?:ag|äge|ägen))?",
+      "kurz": "Staatlich geförderte private Altersvorsorge seit 2002, für Neuverträge ab 2027 abgelöst vom Altersvorsorgedepot.",
+      "text": "Riester-Verträge bekommen Zulagen und Steuervorteile, müssen aber Beiträge und Zulagen zum Rentenbeginn garantieren. Deshalb legen sie meist vorsichtig und oft teuer an. Ab 2027 lässt sich das Guthaben ins Altersvorsorgedepot übertragen, ohne die Förderung zu verlieren. Wer kündigt und auszahlen lässt, zahlt Zulagen und Steuervorteile zurück.",
+     "seite": "riester-kuendigen-oder-behalten", "wiki": "https://de.wikipedia.org/wiki/Riester-Rente"}
   ]
 }
