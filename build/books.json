@@ -60,6 +60,72 @@
           "seiten": [
             "dividenden-etf-oder-thesaurierend"
           ]
+        },
+        {
+          "titel": "Einfach genial entscheiden in Geld- und Finanzfragen",
+          "autor": "Hartmut Walz",
+          "text": "Walz ist Professor für Finanzen und verkauft keine Produkte. Er erklärt, warum wir bei Geld systematisch falsch entscheiden und wie Fehlanreize von Vermittlern und Finfluencern wirken. Im Finanzrocker-Interview bringt er die Ruhestandsplanung auf den Punkt: lieber den „Fehler erster Art“ (am Ende des Lebens ist noch Geld übrig) als den zweiter Art (am Ende des Geldes ist noch Leben übrig). Der Gastgeber hat alle Walz-Bücher gelesen und empfiehlt sie weiter.",
+          "quelle": "[[faBaBpU8ltI|Finanzrocker]]",
+          "suche": "Hartmut Walz Einfach genial entscheiden in Geld- und Finanzfragen",
+          "seiten": [
+            "finanz-influencer-bafin",
+            "4-prozent-regel",
+            "dividende-oder-entnahmeplan"
+          ]
+        },
+        {
+          "titel": "Die Bank gewinnt immer",
+          "autor": "Gerhard Schick",
+          "text": "Der frühere Bundestagsabgeordnete und Gründer der Bürgerbewegung Finanzwende über Provisionen, Lobbyismus und warum Kleinanleger oft verlieren. Im Finanzwesir-Podcast heißt es: „wirklich gut, aber sehr pessimistisch“. Gut als Gegengift zu Verkaufsgesprächen, weniger als Anleitung.",
+          "quelle": "[[fFytG6HD1Qo|Finanzwesir]]",
+          "suche": "Gerhard Schick Die Bank gewinnt immer",
+          "seiten": [
+            "finanz-influencer-bafin",
+            "unserioese-finanz-gurus-erkennen",
+            "riester-kuendigen-oder-behalten"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sparen und Lebensplanung",
+      "intro": "Für Stufe 0 im Playbook: wie viel du sparst und wofür. Diese Bücher prägen die FIRE- und Frugalismus-Szene, eines widerspricht ihr ausdrücklich.",
+      "buecher": [
+        {
+          "titel": "Der reichste Mann von Babylon",
+          "autor": "George S. Clason",
+          "text": "Ein Klassiker von 1926 in Gleichnissen: zuerst dich selbst bezahlen, mindestens ein Zehntel sparen, Schulden geordnet abbauen. Finanzfluss nennt sich „sehr großer Fan“. Eine Yale-Studie, die Finanzfluss bespricht, zeigt: Solche Faustregeln sind nicht immer optimal, aber leicht umzusetzen. Für Einsteiger gut, für die Geldanlage zu alt.",
+          "quelle": "[[K_8ee9CLto8|Finanzfluss]]",
+          "suche": "George S. Clason Der reichste Mann von Babylon",
+          "seiten": [
+            "frugalismus-rente-mit-40",
+            "teilzeit-rente"
+          ]
+        },
+        {
+          "titel": "Your Money or Your Life",
+          "autor": "Vicki Robin, Joe Dominguez",
+          "de": "Englisch, erstmals 1992",
+          "text": "Gilt als Gründungswerk der FIRE-Bewegung, hier wurde der Begriff „Financial Independence“ bekannt. Kernidee: Ausgaben in Lebensstunden umrechnen statt Budgets zu führen. Frugalist Oliver Noelting nennt es bei Finanztip als Grundlage seines Ansatzes.",
+          "quelle": "[[dVG1uNzRvzU|Finanztip]]",
+          "suche": "Vicki Robin Your Money or Your Life",
+          "seiten": [
+            "frugalismus-rente-mit-40",
+            "teilzeit-rente"
+          ]
+        },
+        {
+          "titel": "Die With Zero",
+          "autor": "Bill Perkins",
+          "de": "Englischer Originaltitel, auch auf Deutsch erschienen",
+          "text": "Das Gegenstück zum Frugalismus: Geld ist nur so viel wert wie die Erlebnisse, die du dir damit in der richtigen Lebensphase kaufst. Ziel ist, nicht als reichster Mensch auf dem Friedhof zu landen. Der Finanzwesir nennt es einen „Frontalangriff auf die frugalistische Bewegung“ und trotzdem das interessanteste Buch seines Jahres. Kritik dort: Perkins schreibt als vielfacher Millionär. Auch Dividenden-Blogger Ingo Scholtz empfiehlt es beim Finanzrocker.",
+          "quelle": "[[fFytG6HD1Qo|Finanzwesir]], [[rgtW5vFbg8g|Finanzrocker]]",
+          "suche": "Bill Perkins Die With Zero",
+          "seiten": [
+            "frugalismus-rente-mit-40",
+            "4-prozent-regel",
+            "dividende-oder-entnahmeplan"
+          ]
         }
       ]
     },
