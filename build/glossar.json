@@ -29,7 +29,7 @@
     {"id": "covered-call", "term": "Covered Call", "kat": "Geldanlage", "p": "Covered[- ]Calls?(?:-ETFs?)?",
      "kurz": "Optionsstrategie: Prämien einnehmen, dafür Kursgewinne nach oben begrenzen.",
      "text": "Wer Aktien besitzt, verkauft darauf Kaufoptionen und kassiert dafür eine Prämie. Steigt der Kurs stark, muss er die Aktien zum vereinbarten Preis abgeben und verpasst den Gewinn darüber. Covered-Call-ETFs werben mit sehr hohen Ausschüttungen, bleiben langfristig aber oft hinter dem normalen Index zurück.",
-     "seite": "dividenden-etf-oder-thesaurierend", "wiki": "https://de.wikipedia.org/wiki/Covered_Call"},
+     "seite": "covered-call-etf-erfahrungen", "wiki": "https://de.wikipedia.org/wiki/Covered_Call"},
     {"id": "dividende", "term": "Dividende", "kat": "Geldanlage", "p": "Dividenden?",
      "kurz": "Der Teil des Gewinns, den ein Unternehmen an seine Aktionäre auszahlt.",
      "text": "Ein Unternehmen zahlt einen Teil seines Gewinns an die Aktionäre aus, meist einmal im Jahr oder quartalsweise. Am Tag der Auszahlung sinkt der Aktienkurs ungefähr um die Dividende. Sie ist also kein Geschenk, sondern eine Umbuchung vom Depot aufs Konto, die zudem versteuert wird.",
@@ -181,6 +181,10 @@
     {"id": "riester", "term": "Riester-Rente", "kat": "Geldanlage", "p": "Riester(?:-Rente|-Vertr(?:ag|äge|ägen)|vertr(?:ag|äge|ägen))?",
       "kurz": "Staatlich geförderte private Altersvorsorge seit 2002, für Neuverträge ab 2027 abgelöst vom Altersvorsorgedepot.",
       "text": "Riester-Verträge bekommen Zulagen und Steuervorteile, müssen aber Beiträge und Zulagen zum Rentenbeginn garantieren. Deshalb legen sie meist vorsichtig und oft teuer an. Ab 2027 lässt sich das Guthaben ins Altersvorsorgedepot übertragen, ohne die Förderung zu verlieren. Wer kündigt und auszahlen lässt, zahlt Zulagen und Steuervorteile zurück.",
-     "seite": "riester-kuendigen-oder-behalten", "wiki": "https://de.wikipedia.org/wiki/Riester-Rente"}
+     "seite": "riester-kuendigen-oder-behalten", "wiki": "https://de.wikipedia.org/wiki/Riester-Rente"},
+    {"id": "etp", "term": "ETP", "kat": "Geldanlage", "p": "ETPs?",
+     "kurz": "Börsengehandeltes Produkt, rechtlich meist eine Schuldverschreibung und kein Fonds.",
+     "text": "Exchange Traded Product: Oberbegriff für börsengehandelte Produkte wie ETCs und ETNs. Anders als ein ETF ist ein ETP meist kein Sondervermögen, sondern eine Schuldverschreibung des Anbieters. Geht der Anbieter pleite, droht ein Verlust (Emittentenrisiko). Steuerlich gibt es keine Teilfreistellung wie bei Aktienfonds.",
+     "seite": "covered-call-etf-erfahrungen", "wiki": "https://de.wikipedia.org/wiki/Exchange-traded_product"}
   ]
 }
