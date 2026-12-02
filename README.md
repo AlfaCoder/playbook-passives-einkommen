@@ -1,6 +1,15 @@
 # Playbook Passives Einkommen
 
-Statische Website: kritische Auswertung von 95 YouTube-Videos zu passivem Einkommen, mit Modellen, Selbsttests, Rechnern, Warnsignalen und einem 90-Tage-Plan.
+**Website: [playbook-passives-einkommen.de](https://playbook-passives-einkommen.de)**
+
+Statische Website: kritische Auswertung von 118 YouTube-Videos zu passivem Einkommen, mit Modellen, Selbsttests, Rechnern, Warnsignalen, Glossar, Themenseiten und einem 90-Tage-Plan.
+
+Beliebte Seiten:
+- [Rechner: Kapital für 1.000 € passives Einkommen](https://playbook-passives-einkommen.de/rechner-kapital-passives-einkommen/)
+- [Renteninformation verstehen und Rentenlücke berechnen](https://playbook-passives-einkommen.de/renteninformation-verstehen/)
+- [Riester: kündigen, behalten oder übertragen?](https://playbook-passives-einkommen.de/riester-kuendigen-oder-behalten/)
+- [Altersvorsorgedepot 2027](https://playbook-passives-einkommen.de/altersvorsorgedepot-2027/)
+- [Alle Themen](https://playbook-passives-einkommen.de/themen/)
 
 - `index.html` – das Playbook (eine Datei, kein Build-Schritt)
 - `impressum.html`, `datenschutz.html`, `legal.css` – Rechtliches
