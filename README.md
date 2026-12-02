@@ -2,7 +2,7 @@
 
 **Website: [playbook-passives-einkommen.de](https://playbook-passives-einkommen.de)**
 
-Statische Website: kritische Auswertung von 118 YouTube-Videos zu passivem Einkommen, mit Modellen, Selbsttests, Rechnern, Warnsignalen, Glossar, Themenseiten und einem 90-Tage-Plan.
+Statische Website: kritische Auswertung von 122 YouTube-Videos zu passivem Einkommen, mit Modellen, Selbsttests, Rechnern, Warnsignalen, Glossar, Themenseiten und einem 90-Tage-Plan.
 
 Beliebte Seiten:
 - [Rechner: Kapital für 1.000 € passives Einkommen](https://playbook-passives-einkommen.de/rechner-kapital-passives-einkommen/)

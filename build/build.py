@@ -234,13 +234,13 @@ def render_hub():
     url = DOMAIN + "/themen/"
     cards = "".join(f'<a href="/{p["slug"]}/"><b>{esc(p["h1"])}</b><span>{esc(p["short"])}</span></a>' for p in PAGES)
     out = head("Alle Themen: passives Einkommen im Realitätscheck",
-               f"Rechner, Modelle und Selbsttests: {len(PAGES)} Themenseiten zu passivem Einkommen, Nebenjob und Geldanlage, ausgewertet aus 118 YouTube-Videos.",
+               f"Rechner, Modelle und Selbsttests: {len(PAGES)} Themenseiten zu passivem Einkommen, Nebenjob und Geldanlage, ausgewertet aus 122 YouTube-Videos.",
                url, DOMAIN + "/og.png", modified=max(page_mod(p) for p in PAGES)) + nav("/themen/") + f'''
 <main class="read">
 <p class="crumbs"><a href="/">Playbook</a> / Themen</p>
 <article>
 <h1>Alle Themen</h1>
-<p class="lede">Jede Seite beantwortet eine konkrete Frage zu passivem Einkommen, mit den Zahlen aus 118 ausgewerteten YouTube-Videos und den Links zu den Quellen.</p>
+<p class="lede">Jede Seite beantwortet eine konkrete Frage zu passivem Einkommen, mit den Zahlen aus 122 ausgewerteten YouTube-Videos und den Links zu den Quellen.</p>
 <div class="more">{cards}<a href="/buecher/"><b>Bücher aus den Videos</b><span>Welche Bücher die Creator empfehlen, nach Thema sortiert.</span></a></div>
 {SHARE}
 {DLBOX}
@@ -459,7 +459,7 @@ if __name__ == "__main__":
     if "--no-images" not in sys.argv:
         for p in PAGES:
             og_image(os.path.join(ROOT, p["slug"], "og.png"), "Playbook · " + p.get("og_eyebrow", "Realitätscheck"), p["og_title"], p["og_sub"])
-        og_image(os.path.join(ROOT, "buecher", "og.png"), "Playbook · Leseliste", "Bücher aus <em>95 Videos</em>", "Was Creator zu Geld, Business und Verkauf empfehlen – mit Einordnung.")
+        og_image(os.path.join(ROOT, "buecher", "og.png"), "Playbook · Leseliste", "Bücher aus <em>122 Videos</em>", "Was Creator zu Geld, Business und Verkauf empfehlen – mit Einordnung.")
         og_image(os.path.join(ROOT, "arbeitsheft", "og.png"), "Kostenloses PDF", "90-Tage-Startplan <em>zum Ausdrucken</em>", "Ausgaben-Check, Freiheitszahl, Ideen-Test, 13-Wochen-Tracker. Ohne Anmeldung.")
         pdf(os.path.join(B, "arbeitsheft-pdf.html"), os.path.join(ROOT, "arbeitsheft", "Arbeitsheft-90-Tage-Startplan.pdf"))
         src = os.path.join(B, "arbeitsheft-pdf.html").replace("\\", "/")
