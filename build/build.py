@@ -45,15 +45,25 @@ idx = rd(os.path.join(ROOT, "index.html"))
 SRC = {}
 for m in re.finditer(r'"([\w-]{11})":\["([^"]*)","([^"]*)"', idx):
     SRC.setdefault(m.group(1), (m.group(2), m.group(3)))
+# Podcastfolgen ohne YouTube-Fassung: const P = {"fr-0268":["Show","Titel","Hinweis","https://…"]}
+POD = {}
+for m in re.finditer(r'"([a-z]{2,3}-\d{4})":\["([^"]*)","([^"]*)","[^"]*","(https?://[^"]+)"\]', idx):
+    POD[m.group(1)] = (m.group(2), m.group(3), m.group(4))
 
 def yt_links(body):
     def r(m):
-        vid, label = m.group(1), m.group(2)
-        if vid not in SRC:
-            sys.exit(f"Unbekannte Video-ID {vid}")
-        ch, title = SRC[vid]
-        return f'<a href="https://www.youtube.com/watch?v={vid}" rel="noopener" title="{esc(ch)}: {esc(title)}">{label or esc(ch)}</a>'
-    return re.sub(r"\[\[([\w-]{11})(?:\|([^\]]+))?\]\]", r, body)
+        key, label = m.group(1), m.group(2)
+        if key.startswith("pod:"):
+            ep = key[4:]
+            if ep not in POD:
+                sys.exit(f"Unbekannte Podcastfolge {ep}")
+            show, title, url = POD[ep]
+            return f'<a href="{esc(url)}" rel="noopener" title="Podcast · {esc(show)}: {esc(title)}">{label or esc(show)}</a>'
+        if key not in SRC:
+            sys.exit(f"Unbekannte Video-ID {key}")
+        ch, title = SRC[key]
+        return f'<a href="https://www.youtube.com/watch?v={key}" rel="noopener" title="{esc(ch)}: {esc(title)}">{label or esc(ch)}</a>'
+    return re.sub(r"\[\[(pod:[a-z]{2,3}-\d{4}|[\w-]{11})(?:\|([^\]]+))?\]\]", r, body)
 
 # --- Seiten einlesen ---
 PAGES = []
@@ -93,7 +103,7 @@ def mmenu(current=""):
             + '<p class="mh">Rechtliches</p><div class="mlegal">' + a("/impressum.html", "Impressum") + a("/datenschutz.html", "Datenschutz") + '</div>'
             + '</div>')
 
-FOOTER = ('<footer class="read">Zusammenfassung und Einordnung öffentlich zugänglicher YouTube-Videos. Keine Anlage-, Steuer- oder Rechtsberatung. '
+FOOTER = ('<footer class="read">Zusammenfassung und Einordnung öffentlich zugänglicher YouTube-Videos und Podcasts. Keine Anlage-, Steuer- oder Rechtsberatung. '
           'Zahlen der Creator sind nicht unabhängig geprüft. Alle Angaben ohne Gewähr: Trotz Sorgfalt können Fehler oder veraltete Werte enthalten sein. '
           'Hinweise auf Fehler gern an <a href="mailto:info@playbook-passives-einkommen.de">info@playbook-passives-einkommen.de</a>.'
           '<div class="links"><a href="/">Playbook</a><a href="/themen/">Alle Themen</a><a href="/buecher/">Bücher</a><a href="/glossar/">Glossar</a>'
@@ -213,7 +223,7 @@ def render_page(p):
 <article>
 <h1>{esc(p["h1"])}</h1>
 <p class="lede">{p["lede"]}</p>
-<p class="meta">Stand: November 2026 · Ausgewertet aus {p.get("n_sources","mehreren")} YouTube-Videos · keine Anlageberatung · <a href="/impressum.html#gewaehr">Angaben ohne Gewähr</a></p>
+<p class="meta">Stand: Dezember 2026 · Ausgewertet aus {p.get("n_sources","mehreren")} Quellen · keine Anlageberatung · <a href="/impressum.html#gewaehr">Angaben ohne Gewähr</a></p>
 {body}
 {booktips(p["slug"])}
 {SHARE}
@@ -234,13 +244,13 @@ def render_hub():
     url = DOMAIN + "/themen/"
     cards = "".join(f'<a href="/{p["slug"]}/"><b>{esc(p["h1"])}</b><span>{esc(p["short"])}</span></a>' for p in PAGES)
     out = head("Alle Themen: passives Einkommen im Realitätscheck",
-               f"Rechner, Modelle und Selbsttests: {len(PAGES)} Themenseiten zu passivem Einkommen, Nebenjob und Geldanlage, ausgewertet aus 176 YouTube-Videos.",
+               f"Rechner, Modelle und Selbsttests: {len(PAGES)} Themenseiten zu passivem Einkommen, Nebenjob und Geldanlage, ausgewertet aus 188 YouTube-Videos.",
                url, DOMAIN + "/og.png", modified=max(page_mod(p) for p in PAGES)) + nav("/themen/") + f'''
 <main class="read">
 <p class="crumbs"><a href="/">Playbook</a> / Themen</p>
 <article>
 <h1>Alle Themen</h1>
-<p class="lede">Jede Seite beantwortet eine konkrete Frage zu passivem Einkommen, mit den Zahlen aus 176 ausgewerteten YouTube-Videos und den Links zu den Quellen.</p>
+<p class="lede">Jede Seite beantwortet eine konkrete Frage zu passivem Einkommen, mit den Zahlen aus 188 ausgewerteten YouTube-Videos und den Links zu den Quellen.</p>
 <div class="more">{cards}<a href="/buecher/"><b>Bücher aus den Videos</b><span>Welche Bücher die Creator empfehlen, nach Thema sortiert.</span></a></div>
 {SHARE}
 {DLBOX}
@@ -459,7 +469,7 @@ if __name__ == "__main__":
     if "--no-images" not in sys.argv:
         for p in PAGES:
             og_image(os.path.join(ROOT, p["slug"], "og.png"), "Playbook · " + p.get("og_eyebrow", "Realitätscheck"), p["og_title"], p["og_sub"])
-        og_image(os.path.join(ROOT, "buecher", "og.png"), "Playbook · Leseliste", "Bücher aus <em>176 Videos</em>", "Was Creator zu Geld, Business und Verkauf empfehlen – mit Einordnung.")
+        og_image(os.path.join(ROOT, "buecher", "og.png"), "Playbook · Leseliste", "Bücher aus <em>188 Videos</em>", "Was Creator zu Geld, Business und Verkauf empfehlen – mit Einordnung.")
         og_image(os.path.join(ROOT, "arbeitsheft", "og.png"), "Kostenloses PDF", "90-Tage-Startplan <em>zum Ausdrucken</em>", "Ausgaben-Check, Freiheitszahl, Ideen-Test, 13-Wochen-Tracker. Ohne Anmeldung.")
         pdf(os.path.join(B, "arbeitsheft-pdf.html"), os.path.join(ROOT, "arbeitsheft", "Arbeitsheft-90-Tage-Startplan.pdf"))
         src = os.path.join(B, "arbeitsheft-pdf.html").replace("\\", "/")
