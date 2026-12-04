@@ -118,3 +118,8 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
   nav.top a.cta{order:2;margin-left:0}
   nav.top::after{content:"";position:absolute;top:0;bottom:0;right:0;width:32px;pointer-events:none;background:linear-gradient(to right,transparent,var(--bg))}
 }
+
+.ownbook{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:var(--accent-soft);border-radius:var(--r);padding:18px;margin:18px 0 10px}
+.ownbook img{width:110px;height:auto;border-radius:4px;display:block}
+.ownbook p{margin:0 0 12px}
+@media (max-width:480px){.ownbook{grid-template-columns:1fr}.ownbook img{width:96px}}
